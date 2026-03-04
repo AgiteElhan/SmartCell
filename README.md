@@ -37,8 +37,8 @@ Sistem ini dibangun menggunakan **CodeIgniter 3** dengan tujuan menghadirkan pro
 ### 1️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/username/pos-smartcell.git
-cd pos-smartcell
+git clone https://github.com/AgiteElhan/SmartCell.git
+cd SmartCell
 ```
 
 ### 2️⃣ Pindahkan ke Web Server
@@ -53,7 +53,7 @@ cd pos-smartcell
 Buat database baru di phpMyAdmin:
 
 ```
-smartcell_pos
+smartcell
 ```
 
 Import file `.sql` yang tersedia di folder project.
@@ -72,7 +72,7 @@ application/config/database.php
 'hostname' => 'localhost',
 'username' => 'root',
 'password' => '',
-'database' => 'smartcell_pos',
+'database' => 'smartcell',
 ```
 
 ---
@@ -86,7 +86,7 @@ application/config/config.php
 ```
 
 ```php
-$config['base_url'] = 'http://localhost/pos-smartcell/';
+$config['base_url'] = 'http://localhost/smartcell/';
 ```
 
 ---
@@ -96,7 +96,7 @@ $config['base_url'] = 'http://localhost/pos-smartcell/';
 Buka di browser:
 
 ```
-http://localhost/pos-smartcell
+http://localhost/smartcell
 ```
 
 ---
@@ -132,31 +132,12 @@ pos-smartcell/
 Contoh:
 
 ```
-/docs/dashboard.png
-/docs/transaksi.png
+<img width="1912" height="894" alt="image" src="https://github.com/user-attachments/assets/015a7edf-b304-41c0-9116-72876ffe4e98" />
+<img width="1897" height="871" alt="image" src="https://github.com/user-attachments/assets/7f0bb6d7-a723-4b82-86fa-69a666b3e379" />
+
+
 ```
 
----
-
-## 🚀 Roadmap (Opsional)
-
-* [ ] Export laporan ke Excel
-* [ ] Dashboard grafik penjualan
-* [ ] Multi-cabang
-* [ ] PWA / Mobile support
-
----
-
-## 🤝 Kontribusi
-
-Pull request dan masukan sangat terbuka.
-
-1. Fork repo
-2. Buat branch fitur
-3. Commit perubahan
-4. Open Pull Request
-
----
 
 ## 📄 Lisensi
 
