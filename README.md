@@ -123,21 +123,6 @@ pos-smartcell/
 └── database/
 ```
 
----
-
-## 📸 Preview
-
-## Dashboard
-
-![Dashboard POS](docs/dashboard.png)
-
-## Transaksi
-
-![Transaksi POS](docs/transaksi.png)
-
-
-```
-
 
 ## 📄 Lisensi
 
