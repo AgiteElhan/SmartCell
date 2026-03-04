@@ -1,0 +1,255 @@
+/* ========================================
+   KASIR STYLES - Modern POS Interface
+   ======================================== */
+
+/* Product Card Styling */
+.product-card {
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+    border-color: #4e73df;
+}
+
+.product-img-wrapper {
+    position: relative;
+    overflow: hidden;
+    background: #f8f9fc;
+}
+
+.product-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover .product-img {
+    transform: scale(1.05);
+}
+
+.product-img-placeholder {
+    width: 100%;
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e9ecef;
+}
+
+.product-stock-badge {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.product-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: #5a5c69;
+    height: 36px;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+
+.product-price {
+    color: #4e73df;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.btn-add-product {
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 6px;
+}
+
+/* Cart Item Styling */
+.cart-item {
+    background: #f8f9fc;
+    transition: all 0.2s ease;
+}
+
+.cart-item:hover {
+    background: #eaecf4;
+}
+
+.item-name {
+    display: block;
+    color: #5a5c69;
+    font-size: 13px;
+}
+
+.item-price, .item-qty {
+    font-size: 12px;
+}
+
+.item-subtotal {
+    font-size: 14px;
+}
+
+.item-imei {
+    font-size: 11px;
+}
+
+/* Payment Summary */
+.payment-summary {
+    background: #f8f9fc;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 12px;
+}
+
+/* Search Bar Enhancement */
+#searchProduct {
+    border-left: none;
+    font-size: 14px;
+}
+
+#searchProduct:focus {
+    box-shadow: none;
+    border-color: #4e73df;
+}
+
+/* Card Headers with Gradient */
+.bg-gradient-primary {
+    background: linear-gradient(135deg, #4e73df 0%, #224abe 100%);
+}
+
+.bg-gradient-success {
+    background: linear-gradient(135deg, #1cc88a 0%, #13855c 100%);
+}
+
+.bg-gradient-info {
+    background: linear-gradient(135deg, #36b9cc 0%, #258391 100%);
+}
+
+.bg-gradient-warning {
+    background: linear-gradient(135deg, #f6c23e 0%, #dda20a 100%);
+}
+
+/* Scrollbar Styling */
+#cartContainer::-webkit-scrollbar {
+    width: 6px;
+}
+
+#cartContainer::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+#cartContainer::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 10px;
+}
+
+#cartContainer::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+/* Empty Cart State */
+#emptyCart {
+    padding: 30px 20px;
+}
+
+#emptyCart i {
+    opacity: 0.3;
+}
+
+/* Button Group Enhancement */
+.btn-group-sm .btn {
+    padding: 2px 8px;
+    font-size: 12px;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 991px) {
+    .col-lg-8, .col-lg-4 {
+        margin-bottom: 20px;
+    }
+    
+    .product-card {
+        margin-bottom: 15px;
+    }
+}
+
+@media (max-width: 767px) {
+    .product-img,
+    .product-img-placeholder {
+        height: 140px;
+    }
+    
+    .product-title {
+        font-size: 12px;
+        height: 32px;
+    }
+    
+    .product-price {
+        font-size: 13px;
+    }
+}
+
+/* Select2 Custom Styling */
+.select2-container--default .select2-selection--single {
+    height: calc(1.5em + .5rem + 2px);
+    border: 1px solid #d1d3e2;
+}
+
+.select2-container--default .select2-selection--single .select2-selection__rendered {
+    line-height: calc(1.5em + .5rem);
+    font-size: 0.875rem;
+}
+
+.select2-container--default .select2-selection--single .select2-selection__arrow {
+    height: calc(1.5em + .5rem + 2px);
+}
+
+/* Loading State */
+.product-card.loading {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+/* Animation for adding items */
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.cart-item.new-item {
+    animation: pulse 0.3s ease;
+}
+
+/* Disable button state */
+.btn:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+/* Flex gap fallback for older browsers */
+.d-flex.gap-2 > * {
+    margin-right: 0.5rem;
+}
+
+.d-flex.gap-2 > *:last-child {
+    margin-right: 0;
+}

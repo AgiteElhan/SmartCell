@@ -1,0 +1,583 @@
+/* operator-custom.css - Letakkan di assets/css/ */
+
+/* Card Header Styling */
+.card-header.bg-gradient-primary {
+    background: linear-gradient(135deg, #4e73df 0%, #224abe 100%);
+}
+
+/* Table Styling */
+#dataTable thead {
+    background: linear-gradient(135deg, #4e73df 0%, #224abe 100%);
+}
+
+#dataTable thead th {
+    border: none;
+    font-weight: 600;
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+#dataTable tbody tr {
+    transition: all 0.3s ease;
+}
+
+#dataTable tbody tr:hover {
+    background-color: #f8f9fc;
+    transform: scale(1.01);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Button Styling */
+.btn-group .btn {
+    margin: 0 2px;
+    transition: all 0.3s ease;
+}
+
+.btn-group .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Search Input Styling */
+.input-group-text.bg-primary {
+    border-color: #4e73df;
+}
+
+.form-control:focus {
+    border-color: #4e73df;
+    box-shadow: 0 0 0 0.2rem rgba(78, 115, 223, 0.25);
+}
+
+/* Badge Styling */
+.badge-info {
+    font-size: 0.85rem;
+    font-weight: 500;
+    padding: 0.5rem 0.75rem;
+}
+
+/* Dropdown Menu Styling */
+.dropdown-menu {
+    border: none;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+.dropdown-header {
+    font-weight: 700;
+    color: #5a5c69;
+}
+
+.dropdown-item {
+    transition: all 0.2s ease;
+}
+
+.dropdown-item:hover {
+    background-color: #f8f9fc;
+    padding-left: 1.75rem;
+}
+
+/* Page Heading */
+.h3.text-gray-800 {
+    font-weight: 700;
+}
+
+/* Responsive Table */
+@media (max-width: 768px) {
+    .table-responsive {
+        font-size: 0.875rem;
+    }
+    
+    .btn-group .btn {
+        padding: 0.25rem 0.5rem;
+        font-size: 0.75rem;
+    }
+    
+    #dataTable thead th {
+        font-size: 0.75rem;
+    }
+}
+
+/* Animation for fade in */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animated--fade-in {
+    animation: fadeIn 0.3s ease-in;
+}
+
+/* Loading State */
+.table-loading {
+    position: relative;
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.table-loading::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 40px;
+    height: 40px;
+    border: 4px solid #f3f3f3;
+    border-top: 4px solid #4e73df;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: translate(-50%, -50%) rotate(0deg); }
+    100% { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+/* operator-custom.css - Letakkan di assets/css/ */
+
+/* Card Header Styling */
+.card-header.bg-gradient-primary {
+    background: linear-gradient(135deg, #4e73df 0%, #224abe 100%);
+}
+
+/* Table Styling */
+#dataTable thead {
+    background: linear-gradient(135deg, #4e73df 0%, #224abe 100%);
+}
+
+#dataTable thead th {
+    border: none;
+    font-weight: 600;
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+#dataTable tbody tr {
+    transition: all 0.3s ease;
+}
+
+#dataTable tbody tr:hover {
+    background-color: #f8f9fc;
+    transform: scale(1.01);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Button Styling */
+.btn-group .btn {
+    margin: 0 2px;
+    transition: all 0.3s ease;
+}
+
+.btn-group .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Search Input Styling */
+.input-group-text.bg-primary {
+    border-color: #4e73df;
+}
+
+.form-control:focus {
+    border-color: #4e73df;
+    box-shadow: 0 0 0 0.2rem rgba(78, 115, 223, 0.25);
+}
+
+/* Badge Styling */
+.badge-info {
+    font-size: 0.85rem;
+    font-weight: 500;
+    padding: 0.5rem 0.75rem;
+}
+
+/* Dropdown Menu Styling */
+.dropdown-menu {
+    border: none;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+.dropdown-header {
+    font-weight: 700;
+    color: #5a5c69;
+}
+
+.dropdown-item {
+    transition: all 0.2s ease;
+}
+
+.dropdown-item:hover {
+    background-color: #f8f9fc;
+    padding-left: 1.75rem;
+}
+
+/* Page Heading */
+.h3.text-gray-800 {
+    font-weight: 700;
+}
+
+/* Responsive Table */
+@media (max-width: 768px) {
+    .table-responsive {
+        font-size: 0.875rem;
+    }
+    
+    .btn-group .btn {
+        padding: 0.25rem 0.5rem;
+        font-size: 0.75rem;
+    }
+    
+    #dataTable thead th {
+        font-size: 0.75rem;
+    }
+}
+
+/* Animation for fade in */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animated--fade-in {
+    animation: fadeIn 0.3s ease-in;
+}
+
+/* Loading State */
+.table-loading {
+    position: relative;
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.table-loading::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 40px;
+    height: 40px;
+    border: 4px solid #f3f3f3;
+    border-top: 4px solid #4e73df;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: translate(-50%, -50%) rotate(0deg); }
+    100% { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+/* ==========================================
+   FORM OPERATOR STYLING
+   ========================================== */
+
+/* Breadcrumb Styling */
+.breadcrumb {
+    background-color: transparent;
+    padding: 0.5rem 1rem;
+    border-radius: 0.35rem;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+}
+
+.breadcrumb-item a {
+    color: #4e73df;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.breadcrumb-item a:hover {
+    color: #224abe;
+}
+
+/* Form Group Styling */
+.form-group label {
+    color: #5a5c69;
+    margin-bottom: 0.5rem;
+}
+
+.form-group label i {
+    margin-right: 0.5rem;
+}
+
+.form-control {
+    border: 1px solid #d1d3e2;
+    border-radius: 0.35rem;
+    padding: 0.75rem 1rem;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: #4e73df;
+    box-shadow: 0 0 0 0.2rem rgba(78, 115, 223, 0.25);
+}
+
+.form-control::placeholder {
+    color: #b7b9cc;
+    font-style: italic;
+}
+
+/* Input Group Styling */
+.input-group-text {
+    background-color: #f8f9fc;
+    border: 1px solid #d1d3e2;
+    color: #5a5c69;
+    font-weight: 500;
+}
+
+.input-group-append .btn {
+    border-color: #d1d3e2;
+}
+
+/* Info Card Styling */
+.card.bg-light {
+    border: 1px solid #e3e6f0;
+    background: linear-gradient(135deg, #f8f9fc 0%, #ffffff 100%);
+}
+
+.card.bg-light .card-body {
+    padding: 1.5rem;
+}
+
+.card.bg-light ul li {
+    padding: 0.5rem 0;
+    border-bottom: 1px dashed #e3e6f0;
+}
+
+.card.bg-light ul li:last-child {
+    border-bottom: none;
+}
+
+/* Button Styling untuk Form */
+#formOperator button[type="submit"] {
+    padding: 0.75rem 2rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+#formOperator button[type="submit"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(78, 115, 223, 0.4);
+}
+
+#formOperator .btn-secondary {
+    padding: 0.75rem 2rem;
+    font-weight: 600;
+}
+
+#formOperator .btn-warning {
+    padding: 0.75rem 2rem;
+    font-weight: 600;
+}
+
+/* Form Text Helper */
+.form-text {
+    font-size: 0.875rem;
+    margin-top: 0.25rem;
+}
+
+/* Required Field Indicator */
+.text-danger {
+    font-weight: bold;
+}
+
+/* Toggle Password Button */
+#togglePassword {
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+#togglePassword:hover {
+    background-color: #e2e6ea;
+}
+
+/* Form Animation */
+#formOperator .form-group {
+    animation: slideInUp 0.5s ease;
+    animation-fill-mode: both;
+}
+
+#formOperator .form-group:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+#formOperator .form-group:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+#formOperator .form-group:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+@keyframes slideInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive Form */
+@media (max-width: 768px) {
+    #formOperator .col-md-4,
+    #formEditOperator .col-md-4 {
+        margin-top: 2rem;
+    }
+    
+    #formOperator button,
+    #formEditOperator button {
+        width: 100%;
+        margin-bottom: 0.5rem;
+    }
+}
+
+/* ==========================================
+   FORM EDIT OPERATOR STYLING
+   ========================================== */
+
+/* Card Header Warning Gradient */
+.card-header.bg-gradient-warning {
+    background: linear-gradient(135deg, #f6c23e 0%, #d4a017 100%);
+}
+
+/* Alert Styling */
+.alert-info {
+    border-left: 4px solid #36b9cc;
+    background-color: #d1ecf1;
+    border-color: #bee5eb;
+}
+
+.alert-info strong {
+    color: #0c5460;
+}
+
+/* Info Card Border Warning */
+.card.border-warning {
+    border-width: 2px;
+    border-color: #f6c23e !important;
+}
+
+/* Form Check Styling */
+.form-check {
+    padding: 1rem;
+    background-color: #fff3cd;
+    border-left: 4px solid #f6c23e;
+    border-radius: 0.35rem;
+}
+
+.form-check-input {
+    width: 1.25rem;
+    height: 1.25rem;
+    margin-top: 0.15rem;
+    cursor: pointer;
+}
+
+.form-check-label {
+    cursor: pointer;
+    font-weight: 500;
+    color: #5a5c69;
+    margin-left: 0.5rem;
+}
+
+/* Button Outline Danger */
+.btn-outline-danger {
+    color: #e74a3b;
+    border-color: #e74a3b;
+}
+
+.btn-outline-danger:hover {
+    background-color: #e74a3b;
+    border-color: #e74a3b;
+    color: #fff;
+}
+
+/* Edit Form Animation */
+#formEditOperator .form-group {
+    animation: slideInUp 0.5s ease;
+    animation-fill-mode: both;
+}
+
+#formEditOperator .form-group:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+#formEditOperator .form-group:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+#formEditOperator .form-group:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+#formEditOperator .form-group:nth-child(4) {
+    animation-delay: 0.4s;
+}
+
+/* Password Field Disabled State */
+#passwordEdit:disabled {
+    background-color: #e9ecef;
+    cursor: not-allowed;
+}
+
+/* Data Info Styling */
+.card-body p.small {
+    line-height: 1.6;
+}
+
+/* Alert Animation */
+.alert {
+    animation: slideInDown 0.5s ease;
+}
+
+@keyframes slideInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card-hover {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-hover:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 1rem 3rem rgba(0,0,0,.175) !important;
+}
+
+.badge-sm {
+    font-size: 0.7rem;
+    padding: 0.25rem 0.5rem;
+}
+
+.border-left-danger {
+    border-left: 0.25rem solid #e74a3b !important;
+}
+
+.border-left-secondary {
+    border-left: 0.25rem solid #858796 !important;
+}
+
+.border-left-dark {
+    border-left: 0.25rem solid #5a5c69 !important;
+}
+
