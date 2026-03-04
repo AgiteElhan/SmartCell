@@ -127,13 +127,13 @@ pos-smartcell/
 
 ## 📸 Preview
 
-> Tambahkan screenshot aplikasi di sini agar repo lebih menarik.
+## Dashboard
 
-Contoh:
+![Dashboard POS](docs/dashboard.png)
 
-```
-<img width="1912" height="894" alt="image" src="https://github.com/user-attachments/assets/015a7edf-b304-41c0-9116-72876ffe4e98" />
-<img width="1897" height="871" alt="image" src="https://github.com/user-attachments/assets/7f0bb6d7-a723-4b82-86fa-69a666b3e379" />
+## Transaksi
+
+![Transaksi POS](docs/transaksi.png)
 
 
 ```
